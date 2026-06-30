@@ -27,6 +27,7 @@ Tuy nhiên, ngành này có một điểm nguy hiểm: AI giúp scale nội dung
 | `03-case-cnet-ai-articles.md` | Brief Case + Harm Map: CNET AI-generated articles |
 | `04-case-taylor-swift-deepfake.md` | Brief Case + Harm Map: Taylor Swift AI deepfake images |
 | `05-industry-risk-pattern-summary.md` | Tổng hợp pattern rủi ro của ngành |
+| `06-group-risk-comparison.md` | Bảng so sánh risk profile giữa các ngành (Bài tập nhóm) |
 | `99-sources.md` | Danh sách nguồn đã dùng |
 
 ## 3. Kết luận ngắn
